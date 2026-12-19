@@ -57,10 +57,64 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de senhas](skills/password-analyzer/SKILL.md) | Analisa exemplos fictícios de senhas, identifica padrões previsíveis e recomenda melhorias de segurança | "Esta senha fictícia é forte?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Identifica vulnerabilidades, avalia riscos e recomenda correções defensivas | "Analise este código em busca de vulnerabilidades." |
+| [Análise de rede](skills/network-scanner/SKILL.md) | Interpreta resultados Nmap, portas, serviços e possíveis riscos | "Analise este resultado do Nmap." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
 ---
+
+## 🔐 Especialização em Cibersegurança
+
+Este projeto foi evoluído para especializar o DIO Agent em **cibersegurança defensiva**, mantendo sua proposta original de mentor educacional.
+
+A especialização foi escolhida para ajudar estudantes a compreender segurança da informação, analisar riscos, identificar vulnerabilidades e aprender boas práticas de proteção.
+
+### Skills desenvolvidas
+
+- **Análise de rede:** interpretação de resultados Nmap, identificação de portas e serviços.
+- **Análise de senhas:** avaliação de exemplos fictícios de senhas e recomendações de segurança.
+- **Análise de vulnerabilidades:** identificação de falhas, avaliação de riscos, recomendações de correção e validação.
+
+### Arquivos criados e modificados
+
+| Arquivo | Alteração |
+|---|---|
+| `AGENTS.md` | Atualizado com as orientações de cibersegurança e integração das Skills. |
+| `README.md` | Atualizado com a documentação da especialização. |
+| `agent/knowledge/security-basics.md` | Criado com fundamentos de segurança da informação. |
+| `agent/app.py` | Criado com funções demonstrativas de autenticação e armazenamento seguro de senhas. |
+| `local_network_scanner.py` | Criado para verificar portas TCP no próprio computador. |
+| `tests/test_local_network_scanner.py` | Criado para testar o scanner. |
+| `skills/network-scanner/` | Criada com `SKILL.md` e documentação. |
+| `skills/password-analyzer/` | Criada com `SKILL.md` e documentação. |
+| `skills/vulnerability-analysis/` | Criada com `SKILL.md` e documentação. |
+
+O arquivo `agent/persona.md` foi mantido sem alterações.
+
+### Como executar
+
+1. Instale um harness compatível com `AGENTS.md`.
+2. Clone este repositório e abra a pasta raiz `dio-agent` no harness.
+3. Permita que o harness leia o `AGENTS.md` e os arquivos do projeto.
+4. Converse com o agente e solicite análises relacionadas às Skills disponíveis.
+
+Para executar os testes do scanner com Python:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+### Melhorias implementadas
+
+- Especialização do agente em cibersegurança defensiva.
+- Orientações para análise de vulnerabilidades com foco em correção.
+- Interpretação de resultados de varreduras de rede.
+- Análise de senhas utilizando exemplos fictícios.
+- Implementação demonstrativa de hash de senhas com Scrypt.
+- Scanner local com testes automatizados.
+
 
 ## 📝 Modelos de prompt
 
